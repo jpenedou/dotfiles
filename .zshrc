@@ -175,6 +175,7 @@ alias ys='yay -Ss'
 alias -g yi='yay -S'
 alias yz='yazi'
 alias zj='zellij'
+alias oc='opencode'
 
 acer() {
     local param="$1"
