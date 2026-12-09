@@ -5,8 +5,11 @@
 // https://yalter.github.io/niri/Configuration:-Outputs
 output "HDMI-A-1" {
     focus-at-startup
+    position x=0 y=0
 }
 output "HDMI-A-2" {
-    off
+    mode "1920x1080@60"
+    scale 1
+    transform "90"
+    position x=-1080 y=-420
 }
-

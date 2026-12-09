@@ -46,7 +46,6 @@ binds {
     Mod5+O repeat=false { toggle-overview; }
 
     Mod+Q repeat=false { close-window; }
-    Alt+Space repeat=false { close-window; }
 
     Mod+Left  { focus-column-left; }
     Mod+Down  { focus-window-down; }
@@ -216,7 +215,6 @@ binds {
     Mod+Ctrl+R { reset-window-height; }
     Mod+F { maximize-column; }
     Mod5+F { maximize-column; }
-    Mod5+Space { maximize-column; }
     Mod+Shift+F { fullscreen-window; }
 
     // Expand the focused column to space not taken up by other fully visible columns.
